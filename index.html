@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yume Sushi</title>
+</head>
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+    *{
+        box-sizing: border-box;
+    }
+    body{
+        margin: 0;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .navbar{
+        display: flex;
+        flex-flow: row wrap;
+        height: 100px;
+        justify-content: center;
+        align-items: center;
+        background-color: black;
+        position: fixed;
+        width: 100%;
+    }
+    .logo{    
+        flex: 20%;
+        text-align: left;
+        color: orangered;
+        font-size: 24px;
+        margin-left: 10%;
+         font-family: "Open Sans", sans-serif;
+    }
+    .menu{
+        flex: 70%;
+        text-align: right;
+        padding-block-end:  20px;
+    }
+    menu a{
+        color: orangered;
+        text-decoration: none;
+        font-size: 20px;
+        padding: 20px 16px;
+    }
+    .menu a:hover{
+        color: white;
+        border-top: 4px solid white;
+    }
+    #botão{
+        background-color: orangered;
+        padding: 10px 20px;
+        color: white;
+        border-radius: 7px;
+        margin-right: 10%;
+        margin-left: 5%;
+    }
+    #botão:hover{
+        border: none;
+        background-color: white;
+        color: coral;
+    }
+    .hamburguer{
+        display: none;
+        font-size: 32px;
+        color: orangered;
+        cursor: pointer;
+        margin-right: 10%;
+    }
+    @media(max-width: 768px){
+        .hamburguer{
+            display: block;
+        }
+    
+    .menu{
+        display: none;
+        flex-direction: column;
+        background-color: black;
+        position: absolute;
+        top: 100%;
+        right: 0;
+        width: 100%;
+        text-align: center;
+    } 
+    .menu.show{
+        display: flex;
+    } 
+    .menu a{
+        padding: 15px 0;
+        display: block;
+        border-top: 1px solid orangered;
+    }
+    }
+    
+</style>
+<body>
+    <nav class="navbar">
+     <div class="logo">
+          <h1>Yume Sushi</h1>
+          </div>
+          <div class="hamburguer" id="hamburguer">&#9776;</div>
+          <div class="menu">
+            <a href="index.html">Home</a>
+            <a href="#">Sobre Nós</a>
+            <a href="#">Cardápio</a>
+            <a href="#" id="botão">Fale Conosco</a>
+          </div>
+    </nav>
+    <header>
+        <div class="linha-cabecalho">
+            <h2>O melhor restaurante</h2>
+            <h2>Yume Sushi</h2>
+            <p>A expressão Lorem ipsum em design gráfico e editoração é um texto padrão
+                 em latim utilizado na produção gráfica para preencher os espaços de
+                  texto em publicações (jornais, revistas, e sites) para testar e 
+                  ajustar aspectos visuais (layout, tipografia, formatação, etc.)
+                   antes de utilizar conteúdo real. Também é utilizado em catálogos 
+                   tipográficos, para demonstrar textos e títulos escritos com as 
+                   fontes</p>
+                   <a href="" class="botão-contato" >Faça seu pedido</a>
+                   <div class="imgcabecalho">
+                    <img src="" style="max-width: 100%;">
+                    <img src="https://www.gettyimages.com.br/fotos/sushi" style="max-width: 100%;">
+                   </div>
+        </div>
+    </header>
+    <div class="info">
+        <h2>Conheça mais sobre a culinária Japonesa</h2>
+        <div class="culinária">
+            <div class="card">
+                <img src="" alt="">
+                <div class="card-text">
+                    <h3>Nigiri</h3>
+                    <p>Uma bola de arroz moldada à mão com uma fatia de peixe cru ou outro ingrediente por cima.</p>
+
+                    <div class="card">
+                <img src="" alt="">
+                <div class="card-text">
+                    <h3>Sashimi</h3>
+                    <p>Fatias finas de peixe cru, servidas sem arroz</p>
+
+                     <div class="card">
+                <img src="" alt="">
+                <div class="card-text">
+                    <h3>Temaki</h3>
+                    <p>Um cone de alga recheado com arroz, peixe e vegetais.</p>
+        <footer>
+           
+             <div class="footer-content">
+                <div class="footer-section contact">      
+                    <h2>contato</h2>
+                    <p><strong>Endereço:</strong>Rua Exemplo: 123, Caxias do Sul , RS</p>
+                    <p><STRONG>Telefone</STRONG>(54) 3223-3223</p>
+                    <p><strong>Email:</strong>contato@email.com</p>
+                </div>
+                 </div>
+            </div>
+             <div class="footer-section hours">
+                    <h2>Horário de Funcionamento</h2>
+                    <p>Segunda à sexta : 11:00 - 22:00</p>
+                    <p>Sábado: 12:00 - 23:00</p>
+                    <p>Domingo: 12:00 - 21:00</p>
+                </div>
+
+                <div class="footer-section Social">
+                    <h2>Siga-nos</h2>
+                    <a href=""><img src="" alt="">/a>
+                    <a href=""><img src="" alt="">/a>
+                    <a href=""><img src="" alt="">/a>
+                </div>
+            </div>
+
+                 <div class="footer-section map">
+                    <h2>Localização</h2>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3483.8678755637325!2d-51.20209692546527!3d-29.168565491213432!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x951ea3200efac6ed%3A0x7cd369232232c419!2sSenac%20Caxias%20do%20Sul!5e0!3m2!1spt-BR!2sbr!4v1755893102248!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    width="300" height="200" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+                                    </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Yume Sushi. Todos os direitos reservados</p>
+            </div>
+        </footer>
+                     
